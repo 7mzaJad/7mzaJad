@@ -1,6 +1,6 @@
 ## Hello World! 👋
 
-My name is Hamza and I'm A Data Science & Artificail Intelligence Current Student in Pearson BTEC Level 5 Program at Al-Hussein Technical Universitiy
+BTEC Level 5 Program at Al-Hussein Technical Universitiy
 
 
 
